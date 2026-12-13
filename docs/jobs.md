@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.omniconvert.com](https://www.omniconvert.com) |
 | Careers | [https://www.omniconvert.com/about/](https://www.omniconvert.com/about/) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-12T21:43:53.779Z_
+_Generated: 2026-12-13T21:00:37.432Z_
 
 ### Sales Account Executive
 
